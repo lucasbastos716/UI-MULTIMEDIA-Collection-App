@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Login</title>
+        <link rel="stylesheet" href="collectr_styles.css">
+        <link rel="stylesheet" href="collectr_layout.css">
+    </head>
+        <ul>
+            <li a href="index.html">Home</li>
+            <li a href="login.html">Login</li>
+            <li a href="guilds.html">My Guilds</li>
+            <li a href="collections.html">My Collecions</li>
+            <li a href="eshop.html">E-Shop</li>
+            <li a href="shoppingcart.html">Shopping Cart</li>
+        </ul>
+    </nav>
+    <main>
+        <form action="action_page.php" method="post">
+            <div class="imgcontainer">
+                <img src="img_avatar2.png" alt="Avatar" class="avatar">
+            </div>
+
+            <div class="container">
+                <label for="uname"><b>Username</b></label>
+                <input type="text" placeholder="Enter Username" name="uname" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+
+                <button type="submit">Login</button>
+                <label>
+                    <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+            </div>
+            <div class="container">
+                <button type="button" class="cancel-btn">Cancel</button>
+                <span class="psw">Forgot <a href="#">password?</a></span>
+            </div>
+        </form>
+    </main>
+</html>
